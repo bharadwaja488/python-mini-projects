@@ -8,6 +8,7 @@ if bmi < 18.5:
 elif 18.5 <= bmi <2.49:
     print("category:normal weight")
 elif 25 <= bmi <29.9:
-    print("category:over weight gym ki vellu ra mundhu")
+    print("category:Go to the gym and this weight is not safe for u")
 else:
+
     print("category:Obese")
